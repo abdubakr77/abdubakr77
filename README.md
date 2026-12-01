@@ -76,3 +76,41 @@ I build ML systems that hold up outside the notebook. Most of my work is compute
 - 🧪 &nbsp;Solved **50+ ML challenges** on Shipd and designed **5+** of my own with reproducible public / private splits
 - 📚 &nbsp;Learning **NLP** in public, projects coming in early 2027
 - 💬 &nbsp;Ask me about **model selection, leakage, forecasting with uncertainty, and fine-tuning VLMs**
+
+---
+
+<!-- ═══════════════════════════════ CAREER TIMELINE ═══════════════════════════════ -->
+
+## 🗺️ Career timeline
+
+```mermaid
+gantt
+    title 2026, one year of building
+    dateFormat YYYY-MM-DD
+    axisFormat %b %Y
+    todayMarker off
+    section Work
+    deepcsv, open source on PyPI           :active, a1, 2026-03-01, 2026-12-01
+    AI/ML engineer, Upwork (freelance)     :active, a2, 2026-03-01, 2026-12-01
+    ML engineering intern, FlyRank AI      :done,   a3, 2026-07-01, 2026-09-30
+    ML engineer, Shipd (freelance)         :active, a4, 2026-09-01, 2026-12-01
+    Junior AI engineer intern, GenAI Protos :active, a5, 2026-11-01, 2026-12-01
+    section Research & hackathons
+    Chest X-ray preprint published         :milestone, m1, 2026-09-08, 0d
+    NASA Space Apps, MarsWalk Intelligence :done,   b1, 2026-09-01, 2026-11-30
+    section Learning
+    NLP track                              :active, c1, 2026-11-01, 2027-01-31
+```
+
+<div align="center">
+
+| Role | Where | Period | Highlights |
+|:--|:--|:--|:--|
+| 🔎 **Junior AI Engineer** (intern) | GenAI Protos · remote | Nov 2026 – now | Vision model selection benchmark: YOLO26, Swin-B, Qwen3-VL with LoRA |
+| 🧪 **ML Engineer** (freelance) | Shipd · remote | Sep 2026 – now | 50+ challenges solved, 5+ designed with deterministic dataset pipelines |
+| 🪐 **AI & time-series engineer** | NASA Space Apps · Red Horizon Pioneers | Sep – Nov 2026 | Mars weather forecast, FastAPI endpoints, dashboard, deployment |
+| 🔬 **Research, first author** | with Dr. Ashraf Ullah | Preprint, Sep 2026 | Swin V2-B on NIH ChestX-ray14, 0.8495 mean AUC |
+| 🎓 **ML Engineering Intern** | FlyRank AI · remote | Jul – Sep 2026 | 23 applied-ML assignments and a search-ranking capstone |
+| 📦 **Open-source maintainer** | deepcsv on PyPI | Mar 2026 – now | 18,000+ downloads, 26 releases |
+
+</div>
