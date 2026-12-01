@@ -268,3 +268,54 @@ Which of 10 text-to-image models made this face? ICANN 2026 challenge.
 | [FlyRank ML Internship](https://github.com/abdubakr77/flyrank-ml-internship) | 23 assignments and a search-ranking capstone |
 
 </details>
+
+---
+
+<!-- ═══════════════════════════════ DEEP DIVE: MARS ═══════════════════════════════ -->
+
+## 🪐 Inside the Mars weather forecast
+
+<div align="center">
+<a href="https://abdubakr77.github.io/project.html?p=marswalk#film"><img src="assets/marswalk-film.webp" width="92%" alt="Watch the 60-second MarsWalk Intelligence film"/></a>
+<br/><sub>Click to watch the 60-second film and read the case study.</sub>
+</div>
+
+<br/>
+
+```mermaid
+flowchart LR
+    R[(Perseverance MEDA<br/>14,835 hourly rows)] --> Q[Two-stage<br/>quality control]
+    Q --> F[67 features<br/>lags, anomalies,<br/>sun angle, season]
+    F --> M{Ridge + LightGBM<br/>one blend per lead<br/>1 to 7 sols}
+    M --> U[Split-conformal<br/>uncertainty]
+    U --> G[GO / CAUTION / NO-GO<br/>for every hour]
+    G --> A[FastAPI<br/>endpoints]
+    A --> D([Weather<br/>dashboard])
+
+    classDef data fill:#050505,stroke:#e0582b,stroke-width:2px,color:#ffffff
+    classDef step fill:#14161c,stroke:#3f3f46,color:#e5e7eb
+    classDef best fill:#2a1408,stroke:#e0582b,stroke-width:2px,color:#ffffff
+    class R,D data
+    class Q,F,U,G,A step
+    class M best
+```
+
+```mermaid
+xychart-beta
+    title "Ground temperature error by lead time (bars = model, line = 7-sol baseline)"
+    x-axis ["+1 sol", "+2", "+3", "+4", "+5", "+6", "+7"]
+    y-axis "Mean absolute error (K)" 0 --> 3.6
+    bar [1.36, 1.76, 2.16, 2.39, 2.67, 2.80, 2.98]
+    line [2.26, 2.35, 2.70, 2.77, 3.06, 3.11, 3.34]
+```
+
+<div align="center">
+
+| Tested on sols 520 to 700, a season never used to choose the model | Result |
+|:--|:--:|
+| Ground temperature error one sol ahead, model vs baseline | **1.36 K** vs 2.26 K |
+| Ground temperature error seven sols ahead, model vs baseline | **2.98 K** vs 3.34 K |
+| Hours called GO one sol ahead that broke the limits | **1 of 1,437** |
+| Air temperature one sol ahead | 6% better than the baseline; no better at 4 to 6 sols, and the dashboard says so |
+
+</div>
