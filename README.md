@@ -114,3 +114,41 @@ gantt
 | 📦 **Open-source maintainer** | deepcsv on PyPI | Mar 2026 – now | 18,000+ downloads, 26 releases |
 
 </div>
+
+---
+
+<!-- ═══════════════════════════════ HOW I WORK ═══════════════════════════════ -->
+
+## 🧭 How I work
+
+```mermaid
+flowchart LR
+    A([Problem]) --> B[Frame it<br/>decision + metric]
+    B --> C[Audit the data<br/>leakage, shortcuts, labels]
+    C --> D[Split for reality<br/>patient, lesion, time, group]
+    D --> E[Beat a baseline]
+    E --> F{Compare fairly<br/>same split + metrics}
+    F --> G[Study failures<br/>errors, calibration, Grad-CAM]
+    G --> H([Ship<br/>API, app, package])
+
+    classDef ends fill:#050505,stroke:#D4F04A,stroke-width:2px,color:#ffffff
+    classDef step fill:#14161c,stroke:#3f3f46,color:#e5e7eb
+    classDef key fill:#2a1408,stroke:#e0582b,stroke-width:2px,color:#ffffff
+    class A,H ends
+    class B,D,E,G step
+    class C,F key
+```
+
+<div align="center">
+
+| Stage | What I actually do |
+|:--|:--|
+| 🎯 **Frame** | Pin down the decision the model supports, the metric that reflects it, and what good enough means |
+| 🔍 **Audit** | Look for leakage, duplicates, shortcuts and label noise in the raw data before any training |
+| ✂️ **Split** | Patient-level, lesion-level, time-ordered or grouped splits, so the test set looks like the future |
+| 📏 **Baseline** | A simple model or heuristic sets the bar; every model has to clear it, on every slice I report |
+| ⚖️ **Compare** | Same splits, preprocessing and metrics for every model; tune on validation, test once |
+| 🩺 **Diagnose** | Per-class errors, calibration and uncertainty, attention maps, failures published next to wins |
+| 🚀 **Ship** | FastAPI services, Streamlit apps, PyPI releases, reproducible configs and notebooks |
+
+</div>
