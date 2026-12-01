@@ -439,3 +439,46 @@ flowchart LR
 ![Overleaf](https://img.shields.io/badge/LaTeX%20%2F%20Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white)
 
 </div>
+
+---
+
+<!-- ═══════════════════════════════ ACHIEVEMENTS ═══════════════════════════════ -->
+
+## 🏅 Achievements
+
+<div align="center">
+
+| | Achievement |
+|:--:|:--|
+| 🪐 | **NASA Space Apps Challenge 2026**, Galactic Problem Solver · team Red Horizon Pioneers |
+| 🔬 | **First-author preprint** on Research Square · Swin Transformer chest X-ray study |
+| 🧪 | **50+ ML challenges** solved and **5+** designed on Shipd |
+| 📦 | **deepcsv**, 18,000+ downloads on PyPI |
+| 🥇 | **Kaggle Notebooks Expert** · **#8 in Egypt** among AI & ML creators on Favikon (Jun 2026) |
+
+</div>
+
+<!-- ═══════════════════════════════ CERTIFICATIONS ═══════════════════════════════ -->
+
+## 📜 Certifications & education
+
+<div align="center">
+
+<a href="https://abdubakr77.github.io/achievements.html"><img src="https://img.shields.io/badge/NASA-Space%20Apps%202026-0B3D91?style=for-the-badge&logo=nasa&logoColor=white" alt="NASA Space Apps 2026"/></a>
+<a href="https://www.udacity.com/certificate/e/6e93ba3c-28a5-11f1-bd20-3fb9ced1e7dc"><img src="https://img.shields.io/badge/Udacity-AWS%20AI%20Practitioner-02B3E4?style=for-the-badge&logo=udacity&logoColor=white" alt="AWS AI Practitioner Challenge"/></a>
+<a href="https://abdubakr77.github.io/achievements.html"><img src="https://img.shields.io/badge/ITI-Deep%20Learning%20for%20CV-0F766E?style=for-the-badge" alt="Deep Learning for Computer Vision"/></a>
+<a href="https://verify.skilljar.com/c/iydh2pa9cpqo"><img src="https://img.shields.io/badge/Anthropic-AI%20Fluency-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Anthropic AI Fluency"/></a>
+<a href="https://abdubakr77.github.io/achievements.html"><img src="https://img.shields.io/badge/Huawei-HCIA--AI%20V4.0-C7000B?style=for-the-badge&logo=huawei&logoColor=white" alt="Huawei HCIA-AI"/></a>
+<a href="https://abdubakr77.github.io/achievements.html"><img src="https://img.shields.io/badge/Google-Build%20with%20AI-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Google Build with AI"/></a>
+<a href="https://www.credly.com/earner/earned/badge/4bd1de55-46e2-4340-850c-d67fa46fd56b"><img src="https://img.shields.io/badge/McKinsey.org-Forward-051C2C?style=for-the-badge" alt="McKinsey.org Forward"/></a>
+<a href="https://internship.flyrank.ai/verify/FR-D11-6876C-BC949"><img src="https://img.shields.io/badge/FlyRank%20AI-ML%20Internship-0F3D3E?style=for-the-badge" alt="FlyRank AI internship"/></a>
+
+<br/><br/>
+
+<table>
+<tr>
+<td align="center"><img src="https://img.icons8.com/fluency/96/graduation-cap.png" width="38"/><br/><b>B.Sc. Information System Technology</b><br/><sub>Science Valley Academy, Egypt · 2025 – 2029 · Grade: Very Good</sub></td>
+</tr>
+</table>
+
+</div>
