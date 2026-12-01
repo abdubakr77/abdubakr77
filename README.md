@@ -351,3 +351,30 @@ xychart-beta
 <sub>*Estimated batched throughput from the training runs, and the memory of the weights alone. One image is 3.3 points of recall, so small gaps are not reliable.</sub>
 
 </div>
+
+---
+
+<!-- ═══════════════════════════════ NOW LEARNING ═══════════════════════════════ -->
+
+## 📚 Now learning: NLP
+
+```mermaid
+flowchart LR
+    A[Feature extraction] --> B[Text cleansing<br/>stemming, stop words]
+    B --> C[Word embeddings]
+    C --> D[Text classification]
+    D --> E[Text clustering]
+    E --> F[Sentiment analysis]
+    F --> G[N-grams and NER]
+    G --> H[Similarity and<br/>translation]
+    H --> I[Chatbots]
+
+    classDef done fill:#1a2408,stroke:#D4F04A,stroke-width:2px,color:#ffffff
+    classDef now fill:#D4F04A,stroke:#D4F04A,stroke-width:2px,color:#0a0a0a
+    classDef next fill:#14161c,stroke:#3f3f46,color:#a1a1aa
+    class A,B,C done
+    class D now
+    class E,F,G,H,I next
+```
+
+<div align="center"><sub>Green: done · Lime: in progress · Grey: next. Finishing by January 2027, with NLP projects to follow.</sub></div>
