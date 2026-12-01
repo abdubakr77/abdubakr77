@@ -378,3 +378,64 @@ flowchart LR
 ```
 
 <div align="center"><sub>Green: done · Lime: in progress · Grey: next. Finishing by January 2027, with NLP projects to follow.</sub></div>
+
+---
+
+<!-- ═══════════════════════════════ TECH STACK ═══════════════════════════════ -->
+
+## 🛠️ Tech stack
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,react,vite,vercel,git,github,vscode,latex,anaconda&perline=7" alt="Skill icons" />
+</a>
+
+<br/><br/>
+
+#### 🧠 &nbsp;Machine learning & deep learning
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=for-the-badge&logo=keras&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=for-the-badge&logo=microsoft&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge)
+![Optuna](https://img.shields.io/badge/Optuna-2C5BB4?style=for-the-badge)
+
+#### 👁️ &nbsp;Computer vision & VLMs
+
+![Ultralytics](https://img.shields.io/badge/Ultralytics%20YOLO-111F68?style=for-the-badge&logo=ultralytics&logoColor=white)
+![Swin](https://img.shields.io/badge/Swin%20%2F%20ViT-6D28D9?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face%20Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![PEFT](https://img.shields.io/badge/PEFT%20%2F%20LoRA-0F172A?style=for-the-badge&logo=huggingface&logoColor=FFD21E)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Albumentations](https://img.shields.io/badge/Albumentations-CC3366?style=for-the-badge)
+
+#### 📈 &nbsp;Data & forecasting
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+
+#### 🚀 &nbsp;Shipping
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+![PyPI](https://img.shields.io/badge/PyPI%20packaging-3775A9?style=for-the-badge&logo=pypi&logoColor=white)
+
+#### 🧰 &nbsp;Tools
+
+![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
+![Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Overleaf](https://img.shields.io/badge/LaTeX%20%2F%20Overleaf-47A141?style=for-the-badge&logo=overleaf&logoColor=white)
+
+</div>
