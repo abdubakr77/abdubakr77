@@ -319,3 +319,35 @@ xychart-beta
 | Air temperature one sol ahead | 6% better than the baseline; no better at 4 to 6 sols, and the dashboard says so |
 
 </div>
+
+---
+
+<!-- ═══════════════════════════════ DEEP DIVE: BENCHMARK ═══════════════════════════════ -->
+
+## 🔎 Inside the vision model benchmark
+
+<div align="center">
+<a href="https://github.com/abdubakr77/vision-model-selection-benchmark"><img src="assets/vision-benchmark.webp" width="92%" alt="Vision Model Selection Benchmark results"/></a>
+</div>
+
+<br/>
+
+```mermaid
+xychart-beta
+    title "F1 on 330 test boards, threshold chosen on validation"
+    x-axis ["YOLO26-S gray", "YOLO26-S color", "Swin-B gray", "Swin-B color", "Qwen3-VL zero-shot", "Qwen3-VL + LoRA"]
+    y-axis "F1" 0.6 --> 0.9
+    bar [0.794, 0.839, 0.825, 0.812, 0.646, 0.881]
+```
+
+<div align="center">
+
+| Model | Defects found | False alarms | F1 | ms / image* | Weights* |
+|:--|:--:|:--:|:--:|:--:|:--:|
+| YOLO26-S (color) | 26 / 30 | 6 / 300 | 0.839 | **~9** | **19 MB** |
+| Swin-B (color) | **28 / 30** | 11 / 300 | 0.812 | ~50 | 331 MB |
+| Qwen3-VL-4B + LoRA | 26 / 30 | **3 / 300** | **0.881** | ~53 | 8.3 GB |
+
+<sub>*Estimated batched throughput from the training runs, and the memory of the weights alone. One image is 3.3 points of recall, so small gaps are not reliable.</sub>
+
+</div>
