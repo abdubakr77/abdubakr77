@@ -152,3 +152,119 @@ flowchart LR
 | 🚀 **Ship** | FastAPI services, Streamlit apps, PyPI releases, reproducible configs and notebooks |
 
 </div>
+
+---
+
+<!-- ═══════════════════════════════ FEATURED PROJECTS ═══════════════════════════════ -->
+
+## 🏗️ Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🪐 [MarsWalk Intelligence](https://github.com/Hozaifa-777/marswalk-intelligence)
+**NASA Space Apps 2026.** Plans astronaut walks in Jezero Crater and fits each one into a safe weather window. **My part: the forecast, its API, the dashboard, the deployment.**
+
+- Hourly air and ground temperature, **1 to 7 sols ahead**, from 14,835 h of Perseverance data
+- Ground error **1.36 K vs 2.26 K** for the baseline a sol ahead (**40% lower**)
+- Conformal uncertainty → GO / CAUTION / NO-GO hours
+- [Live demo](https://marswalk-intelligence-three.vercel.app/) · [case study and film](https://abdubakr77.github.io/project.html?p=marswalk)
+
+![LightGBM](https://img.shields.io/badge/LightGBM-02569B?style=flat-square&logo=microsoft&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### 🔎 [Vision Model Selection Benchmark](https://github.com/abdubakr77/vision-model-selection-benchmark)
+**GenAI Protos internship.** Tells a company which kind of vision model to ship, scored on 8 dimensions from quality to cost per 1,000 images.
+
+- PCB defects (VisA): **Qwen3-VL-4B + LoRA** best F1 **0.881**, 3 false alarms in 300
+- **YOLO26-S** fastest (~9 ms per image), **Swin-B** finds the most defects (28 / 30)
+- Found a **label leak** in the raw data (board orientation) and removed it
+- Same per-image log for every model, so new ones drop straight in
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![YOLO](https://img.shields.io/badge/YOLO26-111F68?style=flat-square&logo=ultralytics&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Transformers%20%2B%20PEFT-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🫁 [Chest X-ray Classification](https://github.com/abdubakr77/chest-xray-multilabel-classification)
+**First-author preprint** on [Research Square](https://www.researchsquare.com/article/rs-10932750/latest). 14 thoracic diseases from one X-ray.
+
+- 6 architectures under one protocol on **112,120** images, 30,805 patients
+- **Swin V2-B: 0.8495 mean AUC** (validation)
+- Patient-level splits, Focal Loss, per-class thresholds, Grad-CAM++
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Swin](https://img.shields.io/badge/Swin%20Transformer%20V2-6D28D9?style=flat-square)
+
+</td>
+<td width="50%" valign="top">
+
+### 🦷 [Dental X-ray AI](https://github.com/abdubakr77/dental-xray-ai)
+Numbers every tooth on a panoramic X-ray and grades it. [Live app](https://dentavision.streamlit.app/).
+
+- Five stages: **2 YOLO detectors + 3 Swin classifiers**
+- Every class probability shown, so close calls stay visible
+- Five-page Streamlit app, reports to JSON, CSV, PDF
+
+![YOLO](https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=ultralytics&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 📦 [deepcsv](https://github.com/abdubakr77/deepcsv)
+Open-source data cleaning for ML prep, [on PyPI](https://pypi.org/project/deepcsv/).
+
+- **18,000+ downloads**, 26 releases
+- Whole folders of CSV, Excel, JSON and Parquet in one call
+
+![PyPI](https://img.shields.io/pypi/v/deepcsv?style=flat-square&logo=pypi&logoColor=white&color=3775A9)
+![Downloads](https://static.pepy.tech/badge/deepcsv)
+
+</td>
+<td width="50%" valign="top">
+
+### 🎭 [Synthetic Image Attribution](https://github.com/abdubakr77/synthetic-image-attribution)
+Which of 10 text-to-image models made this face? ICANN 2026 challenge.
+
+- Dual-stream EfficientNet-B4: RGB + SRM noise residuals
+- **95%+ accuracy**, test-time augmentation
+
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![EfficientNet](https://img.shields.io/badge/EfficientNet--B4-0F766E?style=flat-square)
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More projects</b></summary>
+<br/>
+
+| Project | Highlights |
+|:--|:--|
+| [Skin Lesion Pipeline](https://github.com/abdubakr77/skin-lesion-segmentation) | Segmentation (melanoma or not) then a Swin V2-S classifier for 6 conditions · custom hair augmentation |
+| [Drone Detection](https://github.com/abdubakr77/yolo-drone-detector) | YOLO26m + ResNet50 second look · 91.8% mAP@50 |
+| [IBM Stock Forecasting](https://github.com/abdubakr77/IBM-Stock-Forecasting-RNN-LSTM-GRU) | RNN vs LSTM vs GRU on 45 years of prices |
+| [Stellar Object Classification](https://github.com/abdubakr77/predicting-stellar-class) | Stacked LightGBM, XGBoost and ExtraTrees on SDSS17, with a teammate |
+| [Breast Cancer Classification](https://github.com/abdubakr77/cancer-classification-TensorFlow) | 5 backbones on ultrasound images · 98.5% val accuracy |
+| [Drowsiness Detection](https://github.com/abdubakr77/drowsiness-detection-eye-state-classification) | ~85K infrared eye images · 0.999 AUC |
+| [Garbage Classification](https://github.com/abdubakr77/garbage-classification-inception-v3) | Inception V3 vs ResNet50 vs EfficientNet-B3 |
+| [Intel Scene Classification](https://github.com/abdubakr77/intel-image-classification-cnn) | Six scene types, InceptionV3 head |
+| [FaceAge Classifier](https://github.com/abdubakr77/FaceAge-Classifier) | Age groups from faces, ResNet50 vs DenseNet121 |
+| [Weather Temperature Prediction](https://github.com/abdubakr77/Weather-Temperature-Prediction) | Gradient boosting regression · R² 0.687 |
+| [FlyRank ML Internship](https://github.com/abdubakr77/flyrank-ml-internship) | 23 assignments and a search-ranking capstone |
+
+</details>
