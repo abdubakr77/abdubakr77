@@ -482,3 +482,43 @@ flowchart LR
 </table>
 
 </div>
+
+---
+
+<!-- ═══════════════════════════════ STATS ═══════════════════════════════ -->
+
+## 📊 GitHub analytics
+
+<div align="center">
+
+<img src="stats.svg" height="175" alt="GitHub stats" />
+&nbsp;
+<img src="top-langs.svg" height="175" alt="Top languages" />
+
+<img width="88%" src="https://streak-stats.demolab.com?user=abdubakr77&theme=dark&hide_border=true&background=0D1117&ring=D4F04A&fire=e0582b&currStreakLabel=D4F04A&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
+
+<img width="88%" src="https://raw.githubusercontent.com/abdubakr77/abdubakr77/output/github-snake-dark.svg" alt="Contribution snake" />
+
+</div>
+
+---
+
+<!-- ═══════════════════════════════ CONTACT ═══════════════════════════════ -->
+
+## 🤝 Let's build something
+
+<div align="center">
+
+**Open to AI / ML engineer roles and freelance work, remote or hybrid.**
+
+<a href="https://abdubakr77.github.io"><img src="https://img.shields.io/badge/Visit%20my%20portfolio-0A0A0A?style=for-the-badge&logo=googlechrome&logoColor=D4F04A" alt="Portfolio"/></a>
+<a href="mailto:abdullah.bakr.official@gmail.com"><img src="https://img.shields.io/badge/abdullah.bakr.official%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/abdubakr"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+
+<br/><br/>
+
+> *"A model is only as good as the split it was tested on."*
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:e0582b,45:14161c,100:050505&height=130&section=footer" width="100%" />
