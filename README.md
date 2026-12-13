@@ -106,7 +106,7 @@ gantt
 
 | Role | Where | Period | Highlights |
 |:--|:--|:--|:--|
-| 🔎 **Junior AI Engineer** (intern) | GenAI Protos · remote | Nov 2026 – now | Vision model selection benchmark: YOLO26, Swin-B, Qwen3-VL with LoRA |
+| 🔎 **Junior AI Engineer** (intern) | GenAI Protos · remote | Nov 2026 – now | Vision model selection benchmark: YOLO26, RF-DETR, Swin-B, Qwen3-VL with LoRA, Cloud API (Gemini) |
 | 🧪 **ML Engineer** (freelance) | Shipd · remote | Sep 2026 – now | 50+ challenges solved, 5+ designed with deterministic dataset pipelines |
 | 🪐 **AI & time-series engineer** | NASA Space Apps · Red Horizon Pioneers | Sep – Nov 2026 | Mars weather forecast, FastAPI endpoints, dashboard, deployment |
 | 🔬 **Research, first author** | with Dr. Ashraf Ullah | Preprint, Sep 2026 | Swin V2-B on NIH ChestX-ray14, 0.8495 mean AUC |
