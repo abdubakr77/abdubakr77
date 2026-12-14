@@ -51,7 +51,7 @@
 <!-- ═══════════════════════════════ ABOUT ═══════════════════════════════ -->
 
 ## 👋 About me
-
+ 
 ```python
 class AbdullahBakr:
     role      = "AI Engineer"
